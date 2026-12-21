@@ -997,3 +997,34 @@ video {
 .film-card img {
   -webkit-tap-highlight-color: rgba(0, 75, 255, 0.35);
 }
+
+/* MOBILE TYPOGRAPHY FIX */
+@media (max-width: 600px) {
+
+  .main-nav a {
+    font-size: 20px !important;
+  }
+
+  .home-content h1 {
+    font-size: 32px !important;
+  }
+
+  .home-content p {
+    font-size: 18px !important;
+  }
+
+  .about-page h1,
+  .about-page h2 {
+    font-size: 30px !important;
+  }
+
+  .about-text p {
+  font-size: 22px !important;
+  line-height: 1.65 !important;
+}
+
+  .film-card h2,
+  .upcoming-film h2 {
+    font-size: 25px !important;
+  }
+}
