@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Lilita+One&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Blaka&display=swap');
 
 * {
@@ -262,34 +263,31 @@ overflow-y: auto;
 }
 
 .main-nav a:nth-child(1) {
-  top: 35%;
+  top: 10%;
   left: 5%;
 }
 
 .main-nav a:nth-child(2) {
-  top: 25%;
+  top: 15%;
   right: 5%;
 }
 
 .main-nav a:nth-child(3) {
-  top: 58%;
-  left: 4%;
+  top: 5%;
+  left: 5%;
 }
 
 .main-nav a:nth-child(4) {
-  top: 45%;
-  right: 18%;
+  top: 10%;
+  right: 5%;
 }
 
 .main-nav a:nth-child(5) {
-  bottom: 10%;
-  left: 7%;
+  bottom: 75%;
+  left: 5%;
 }
 
-.main-nav a:nth-child(6) {
-  bottom: 1%;
-  right: 7%;
-}
+
 
 @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap');
 
@@ -330,7 +328,10 @@ overflow-y: auto;
   display: block;
   width: 100%;
   min-height: 100vh;
-  background: transparent;
+  background-image: url("https://raw.githubusercontent.com/vinayvicky25-dotcom/vinay-portfolio-assets/main/DD6A0E8F-49B7-4FD7-94DA-A02DC23E41B6.gif");
+background-size: 100% auto !important;
+background-position: center top !important;
+background-repeat: no-repeat !important;
   color: white;
   padding: 20px 8% 35px;
   box-sizing: border-box;
@@ -443,7 +444,8 @@ overflow-y: auto;
 
 .films-page {
   min-height: 100vh;
-  background: transparent;
+  background: url("https://raw.githubusercontent.com/vinayvicky25-dotcom/vinay-portfolio-assets/main/8AC7E090-67C9-402B-B7D4-7C0A14A81935.png") center center / contain;
+background-color: #d9c9ee;
   color: white;
   padding: 35px 8%;
   box-sizing: border-box;
@@ -526,11 +528,7 @@ overflow-y: auto;
 }
 
 body {
-  background-image: url("https://raw.githubusercontent.com/vinayvicky25-dotcom/vinay-portfolio-assets/main/40C248C0-98E3-455A-8DD5-78533CB4FCEC.png");
-  background-size: 100% auto;
-  background-position: top center;
-  background-repeat: repeat-y;
-  background-color: #8b1a12;
+  background: url("https://raw.githubusercontent.com/vinayvicky25-dotcom/vinay-portfolio-assets/main/278E7AE9-21AF-4A02-BDE9-66B65A7E7155.png") center center / contain;
 }
 
 .main-nav a {
@@ -544,6 +542,7 @@ body {
 
 .upcoming-page {
   width: 100%;
+  background: url("https://raw.githubusercontent.com/vinayvicky25-dotcom/vinay-portfolio-assets/main/278E7AE9-21AF-4A02-BDE9-66B65A7E7155.png") center center / contain;
   padding: 30px 5%;
   box-sizing: border-box;
   color: white;
@@ -611,6 +610,7 @@ overflow: hidden;
 
 .poster-wall {
   width: 100%;
+  background: url("https://raw.githubusercontent.com/vinayvicky25-dotcom/vinay-portfolio-assets/main/278E7AE9-21AF-4A02-BDE9-66B65A7E7155.png") center center / contain;
   padding: 30px 0 0;
   margin: 0;
   box-sizing: border-box;
@@ -876,7 +876,6 @@ overflow: hidden;
   border-color: #064BFF;
   box-shadow: 0 0 10px rgba(6, 75, 255, 0.3);
 }
-
 .back-to-top {
   display: block;
   width: fit-content;
@@ -886,7 +885,7 @@ overflow: hidden;
   font-size: clamp(20px, 5vw, 32px);
   font-weight: 700;
   text-decoration: none;
-  text-shadow: 3px 3px 0 #0750D8;
+  text-shadow: 3px 3px 0 #91AD83;
   transition: transform 0.3s ease;
 }
 
@@ -1027,4 +1026,234 @@ video {
   .upcoming-film h2 {
     font-size: 25px !important;
   }
+}
+
+.about-page,
+.films-page,
+.upcoming-page,
+.poster-wall {
+  background-attachment: scroll !important;
+  animation: none !important;
+}
+.about-page h1,
+.about-page h2,
+.about-page h3,
+.films-page h1,
+.films-page h2,
+.upcoming-page h1,
+.upcoming-page h2,
+.poster-wall h1 {
+  font-family: 'Lilita One', cursive;
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: -1px;
+  color: #454b68;
+  -webkit-text-stroke: 1px #f5eee2;
+  text-shadow: 3px 3px 0 #30364e;
+}
+.about-page p,
+.films-page p,
+.upcoming-page p {
+  font-family: 'Nippo', sans-serif;
+  font-weight: 500;
+  color: #30364e;
+  line-height: 1.7;
+  -webkit-text-stroke: 0.4px #ffffff;
+}
+.about-reactions,
+.about-whisper {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+}
+.about-text strong {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  -webkit-text-stroke: 1px #171326;
+  text-shadow: 2px 2px 0 #30364e;
+  font-family: 'Lilita One', cursive;
+  font-weight: 400;
+}
+.film-card h2 {
+  font-family: 'Lilita One', cursive;
+  font-weight: 400;
+  color: #454b68;
+  -webkit-text-stroke: 1px #f5eee2;
+  text-shadow: 3px 3px 0 #30364e;
+  text-transform: uppercase;
+}
+.tap-to-watch {
+  position: relative;
+  top: 1mm;
+}
+.upcoming-page h1,
+.upcoming-page h2,
+.upcoming-page h3 {
+  font-family: 'Lilita One', cursive;
+  font-weight: 400;
+  color: #454b68;
+  -webkit-text-stroke: 1px #f5eee2;
+  text-shadow: 3px 3px 0 #30364e;
+  text-transform: uppercase;
+}
+.upcoming-page details summary {
+  color: #454b68 !important;
+  -webkit-text-fill-color: #454b68 !important;
+  -webkit-text-stroke: 0.5px #f5eee2;
+  font-family: 'Lilita One', cursive;
+  cursor: pointer;
+}
+.poster-wall h1,
+.poster-wall h2 {
+  font-family: 'Lilita One', cursive;
+  font-weight: 400;
+  color: #454b68;
+  -webkit-text-stroke: 1px #f5eee2;
+  text-shadow: 3px 3px 0 #30364e;
+  text-transform: uppercase;
+}
+.poster-wall p {
+  font-family: 'Nippo', sans-serif;
+  font-weight: 500;
+  color: #30364e;
+  line-height: 1.7;
+}
+#contact-approach h1,
+#contact-approach h2,
+#contact-approach h3 {
+  font-family: 'Lilita One', cursive;
+  font-weight: 400;
+  color: #454b68;
+  -webkit-text-stroke: 1px #f5eee2;
+  text-shadow: 3px 3px 0 #30364e;
+  text-transform: uppercase;
+}
+#contact-approach p {
+  font-family: 'Nippo', sans-serif;
+  font-weight: 500;
+  color: #30364e;
+  line-height: 1.7;
+}
+#contact-approach a {
+  font-family: 'Lilita One', cursive;
+  color: #30364e;
+  text-decoration: none;
+  transition: color 0.25s ease, text-shadow 0.25s ease;
+}
+#contact-approach a:hover {
+  color: #ffffff;
+  -webkit-text-fill-color: #ffffff;
+  -webkit-text-stroke: 0.5px #30364e;
+  text-shadow: 3px 3px 0 #454b68;
+  transition: 0.25s ease;
+}
+.about-text {
+  border-left-color: #FFFFFF !important;
+}
+.contact-icon {
+  border-color: #FFFFFF !important;
+}
+.contact-icon {
+  color: #FFFFFF !important;
+  -webkit-text-fill-color: #FFFFFF !important;
+}
+#contact-approach button {
+  color: #FFFFFF !important;
+  -webkit-text-fill-color: #FFFFFF !important;
+}
+#contact-approach button[type="submit"] {
+  background-color: #91AD83 !important;
+  color: #454b68 !important;
+  -webkit-text-fill-color: #454b68 !important;
+  border-color: #FFFFFF !important;
+}
+#inquiry-form button[type="submit"] {
+  background-color: #91AD83 !important;
+  color: #454b68 !important;
+  -webkit-text-fill-color: #454b68 !important;
+  border-color: #FFFFFF !important;
+}
+.back-to-top {
+  color: #91AD83 !important;
+  -webkit-text-fill-color: #FFFFFF !important;
+  border-color: #91AD83 !important;
+}
+#inquiry-form textarea {
+  background-color: #91AD83 !important;
+  color: #30364e !important;
+  border-color: #FFFFFF !important;
+}
+
+#inquiry-form textarea::placeholder {
+  color: #454b68 !important;
+  opacity: 1;
+}
+#inquiry-form input {
+  background-color: #91AD83 !important;
+  color: #30364e !important;
+  border-color: #FFFFFF !important;
+}
+
+#inquiry-form input::placeholder {
+  color: #454b68 !important;
+  opacity: 1;
+}
+#inquiry-form label {
+  text-shadow: 2px 2px 0 #FFFFFF !important;
+}
+.main-nav a {
+  font-family: 'Lilita One', cursive !important;
+  font-weight: 400 !important;
+  font-size: 1.5rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #FFFFFF !important;
+  -webkit-text-fill-color: #FFFFFF !important;
+  -webkit-text-stroke: 1px #454b68 !important;
+  text-shadow: 3px 3px 0 #454b68 !important;
+}
+.homepage,
+.home-content,
+.about-page {
+  margin-bottom: 0 !important;
+  padding-bottom: 0 !important;
+}
+
+.about-page {
+  margin-top: 0 !important;
+}
+.about-page,
+.about-page.scroll-reveal {
+  opacity: 1 !important;
+  transform: none !important;
+  animation: none !important;
+  transition: none !important;
+  will-change: auto !important;
+}
+.floating-home {
+  position: fixed;
+  top: 12px;
+  right: 12px;
+  z-index: 9999;
+
+  width: 58px;
+  height: 38px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #fffdfd;
+  border-radius: 50%;
+
+  color: #454b68 !important;
+  font-family: 'Lilita One', cursive;
+  font-size: 11px;
+  text-decoration: none;
+
+  box-shadow:
+    0 4px 0 #c9b8d9,
+    0 6px 10px rgba(48, 54, 78, 0.2),
+    inset 0 3px 5px #ffffff;
+
+  animation: cloudFloat 3s ease-in-out infinite;
 }
