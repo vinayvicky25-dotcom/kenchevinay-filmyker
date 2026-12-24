@@ -328,10 +328,7 @@ overflow-y: auto;
   display: block;
   width: 100%;
   min-height: 100vh;
-  background-image: url("https://raw.githubusercontent.com/vinayvicky25-dotcom/vinay-portfolio-assets/main/DD6A0E8F-49B7-4FD7-94DA-A02DC23E41B6.gif");
-background-size: 100% auto !important;
-background-position: center top !important;
-background-repeat: no-repeat !important;
+  background: none !important;
   color: white;
   padding: 20px 8% 35px;
   box-sizing: border-box;
@@ -1256,4 +1253,20 @@ video {
     inset 0 3px 5px #ffffff;
 
   animation: cloudFloat 3s ease-in-out infinite;
+}
+.about-page {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+
+.about-background-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  z-index: -1;
+  pointer-events: none;
 }
